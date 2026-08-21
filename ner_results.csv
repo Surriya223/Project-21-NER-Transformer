@@ -1,0 +1,10 @@
+Text,Entity,Label,Confidence
+Elon Musk founded Tesla in California.,Elon Musk,PER,0.9974
+Elon Musk founded Tesla in California.,Tesla,ORG,0.9578
+Elon Musk founded Tesla in California.,California,LOC,0.9997
+Microsoft was founded by Bill Gates in Washington.,Microsoft,ORG,0.9995
+Microsoft was founded by Bill Gates in Washington.,Bill Gates,PER,0.9933
+Microsoft was founded by Bill Gates in Washington.,Washington,LOC,0.9989
+Surraya is studying Computer Science in Islamabad.,Surraya,PER,0.993
+Surraya is studying Computer Science in Islamabad.,Science,MISC,0.3912
+Surraya is studying Computer Science in Islamabad.,Islamabad,LOC,0.9996
